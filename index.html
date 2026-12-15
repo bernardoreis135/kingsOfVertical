@@ -1,123 +1,519 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Treinamento de impulsão vertical para atletas de vôlei e basquete. Conheça os planos Bronze, Prata e Ouro.">
-  <title>Impulse Lab | Eleve seu jogo</title>
+  <meta name="description"
+    content="Kings of Vertical — Treinamento de impulsão vertical criado por Bernardo Reis (1,74 m de altura e 3,42 m de alcance). Planos Bronze, Prata e Ouro.">
+  <title>Kings of Vertical | Bernardo Reis — Eleve seu jogo</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header>
+
+  <header id="siteHeader">
     <div class="wrap nav">
-      <a class="brand" href="#">IMPULSE<span>LAB</span></a>
-      <a href="https://api.whatsapp.com/send/?phone=%2B5541992247758&text&type=phone_number&app_absent=0" target="_blank" rel="noopener">WHATSAPP: (41) 99224-7758</a>
+      <a class="brand" href="#topo" aria-label="Kings of Vertical Início">
+        <svg width="175" height="68" viewBox="0 0 380 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="kvLime" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#a0ff62" />
+              <stop offset="100%" stop-color="#5cc914" />
+            </linearGradient>
+            <linearGradient id="kvSilver" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#FFFFFF" />
+              <stop offset="65%" stop-color="#E4E7E5" />
+              <stop offset="100%" stop-color="#AEB5B1" />
+            </linearGradient>
+          </defs>
+          <path d="M148 34L142 13L167 23L190 5L213 23L238 13L232 34H148Z" stroke="url(#kvLime)" stroke-width="5.5"
+            stroke-linejoin="round" fill="none" />
+          <path d="M122 39H142L134 65L163 39H186L152 67L176 92H154L134 71L128 92H108L122 39Z" fill="url(#kvSilver)" />
+          <path d="M178 39H198L204 74L235 39H256L208 92H187L178 39Z" fill="url(#kvSilver)" />
+          <path d="M261 39H273L222 92H210L261 39Z" fill="url(#kvLime)" />
+          <text x="190" y="109" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif"
+            font-weight="800" font-style="italic" font-size="14" letter-spacing="7">KINGS OF</text>
+          <text x="190" y="133" text-anchor="middle" fill="url(#kvSilver)" font-family="Montserrat, sans-serif"
+            font-weight="900" font-style="italic" font-size="28" letter-spacing="2">VERTICAL</text>
+          <ellipse cx="190" cy="140" rx="135" ry="2.2" fill="url(#kvLime)" />
+        </svg>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#metodo">Método</a>
+        <a href="#mentalidade">Mentalidade Kings</a>
+        <a href="#planos">Planos</a>
+        <a href="#bernardo">Bernardo Reis</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="https://wa.me/5541992247758?text=Ol%C3%A1%20Bernardo!%20Vim%20pelo%20site%20Kings%20of%20Vertical%20e%20quero%20saber%20mais%20sobre%20os%20treinos%20de%20impuls%C3%A3o."
+          target="_blank" rel="noopener" class="nav-cta">WhatsApp</a>
+      </nav>
     </div>
   </header>
 
-  <main>
+  <main id="topo">
+    <!-- HERO -->
     <section class="hero">
-      <div class="wrap">
+      <div class="wrap hero-grid">
         <div class="hero-content">
-          <div class="eyebrow">Vôlei • Basquete • Performance</div>
-          <h1>ELEVE SEU JOGO.<br><em>VÁ MAIS ALTO.</em></h1>
-          <p class="lead">Um caminho estruturado para desenvolver sua impulsão vertical, fortalecer o corpo e buscar mais potência nos saltos dentro da quadra.</p>
+          <div class="eyebrow"><span class="eyebrow-dot"></span> TREINAMENTO DE IMPULSÃO VERTICAL</div>
+          <h1>Domine o ar.<br><em>Eleve seu jogo.</em></h1>
+          <p class="lead">Programas estruturados de força explosiva, potência e pliometria para atletas de vôlei e
+            basquete que buscam mais altura, velocidade de reação e controle no salto.</p>
           <div class="actions">
-            <a class="btn primary" href="#planos">CONHEÇA OS TREINOS</a>
-            <a class="btn secondary" href="#metodo">COMO FUNCIONA</a>
+            <a class="btn primary" href="#planos">Conhecer Planos</a>
+            <a class="btn secondary" href="#bernardo">Conhecer Bernardo Reis</a>
           </div>
-          <div class="hero-note">TREINAMENTO • CONSTÂNCIA • EVOLUÇÃO</div>
+          <div class="hero-note">
+            <span>VÔLEI &amp; BASQUETE</span>
+            <span>FIBRAS TIPO I &amp; II</span>
+            <span>VÍDEOS DEMONSTRATIVOS</span>
+            <span>3,42 M DE ALCANCE COMPROVADO</span>
+          </div>
         </div>
+
+        <!-- PAINEL INTERATIVO DE PERFORMANCE -->
+        <aside class="hero-hud reveal" aria-label="Indicadores de Metodologia">
+          <div class="hud-header">
+            <span>KV PERFORMANCE LAB</span>
+            <span class="hud-badge">SISTEMA ATIVO</span>
+          </div>
+          <div class="hud-metrics">
+            <div class="hud-item">
+              <div class="hud-item-top">
+                <strong>Força-Velocidade</strong>
+                <span>Fibras Tipo IIx</span>
+              </div>
+              <div class="hud-bar"><i data-width="94%"></i></div>
+            </div>
+            <div class="hud-item">
+              <div class="hud-item-top">
+                <strong>Reatividade &amp; Mola</strong>
+                <span>Ciclo Along.-Encurt.</span>
+              </div>
+              <div class="hud-bar"><i data-width="88%"></i></div>
+            </div>
+            <div class="hud-item">
+              <div class="hud-item-top">
+                <strong>Blindagem Articular</strong>
+                <span>Aterrissagem Segura</span>
+              </div>
+              <div class="hud-bar"><i data-width="92%"></i></div>
+            </div>
+          </div>
+        </aside>
       </div>
     </section>
 
+    <!-- MÉTODO & MENTALIDADE KINGS -->
     <section id="metodo">
       <div class="wrap">
-        <div class="section-head">
-          <div class="eyebrow">O processo</div>
-          <h2>Salte com propósito.</h2>
-          <p>Mais do que saltar, é desenvolver capacidades físicas que ajudam a construir uma base atlética consistente.</p>
+        <div class="section-head reveal">
+          <div class="eyebrow">O MÉTODO KINGS OF VERTICAL</div>
+          <h2>Saltar mais alto é ciência aplicada à quadra.</h2>
+          <p>Cada fase respeita a evolução das fibras musculares, o tempo de recuperação do sistema nervoso e as
+            demandas reais de vôlei e basquete.</p>
+
+          <div class="sport-tabs" role="tablist" aria-label="Aplicação por esporte">
+            <button class="sport-tab active" data-sport="ambos" type="button">Vôlei &amp; Basquete</button>
+            <button class="sport-tab" data-sport="volei" type="button">Foco Vôlei</button>
+            <button class="sport-tab" data-sport="basquete" type="button">Foco Basquete</button>
+          </div>
         </div>
-        <div class="pillars">
-          <article class="pillar">
-            <div class="number">01 / ADAPTAÇÃO</div>
-            <h3>Construa sua base</h3>
-            <p>Comece respeitando seu nível atual, desenvolvendo familiaridade com os estímulos e criando uma rotina de treino.</p>
-          </article>
-          <article class="pillar">
-            <div class="number">02 / PROGRESSÃO</div>
-            <h3>Evolua com constância</h3>
-            <p>Avance de forma planejada, buscando consistência na execução e progressão adequada dos estímulos.</p>
-          </article>
-          <article class="pillar">
-            <div class="number">03 / PERFORMANCE</div>
-            <h3>Prepare seu potencial</h3>
-            <p>Combine fortalecimento e preparação física para desenvolver capacidades importantes para os saltos esportivos.</p>
-          </article>
+
+        <div class="pillars reveal">
+          <div class="pillar">
+            <div class="number">01</div>
+            <h3>Força &amp; Potência</h3>
+            <p id="pillar1Text">Ativação das fibras de contração rápida (Tipo II) para transformar força bruta em
+              velocidade de saída do solo.</p>
+            <div class="pillar-tag" id="pillar1Tag">↗ Aceleração concêntrica máxima</div>
+          </div>
+          <div class="pillar">
+            <div class="number">02</div>
+            <h3>Pliometria &amp; Reatividade</h3>
+            <p id="pillar2Text">Redução do tempo de contato no chão com saltos reativos, barreiras e controle seguro da
+              aterrissagem.</p>
+            <div class="pillar-tag" id="pillar2Tag">⚡ Menor tempo de contato no solo</div>
+          </div>
+          <div class="pillar">
+            <div class="number">03</div>
+            <h3>Resistência Explosiva</h3>
+            <p id="pillar3Text">Combinação de fibras Tipo I e Tipo II nos níveis avançados para manter impulsão alta até
+              o último set ou quarto.</p>
+            <div class="pillar-tag" id="pillar3Tag">🔋 Impulsão sustentada até o fim</div>
+          </div>
+        </div>
+
+        <!-- MENTALIDADE KINGS -->
+        <div class="training-mindset reveal" id="mentalidade">
+          <div>
+            <div class="eyebrow">MENTALIDADE KINGS</div>
+            <h3>Respeite seu processo. Construa sua própria evolução.</h3>
+            <p>Treinar não é copiar o caminho de outra pessoa. É entender seu momento, reconhecer seus objetivos e
+              manter a consistência para avançar etapa por etapa.</p>
+          </div>
+          <div class="mindset-points">
+            <div>
+              <strong>Identifique-se com seu treino</strong>
+              <span>Escolha uma proposta alinhada ao seu esporte, à sua rotina e ao momento da sua preparação.</span>
+            </div>
+            <div>
+              <strong>Tenha referências, não comparações</strong>
+              <span>Use boas referências de exercícios e métodos como inspiração, respeitando suas necessidades e seu
+                nível atual.</span>
+            </div>
+            <div>
+              <strong>Valorize cada etapa</strong>
+              <span>Resultados consistentes são construídos com paciência, execução consciente, recuperação e
+                regularidade.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CALCULADORA INTERATIVA DE SALTO VERTICAL -->
+        <div class="calc-box reveal" id="calculadora">
+          <div>
+            <div class="eyebrow">FERRAMENTA INTERATIVA</div>
+            <h3 class="calc-heading">Descubra sua Impulsão &amp; Plano Ideal</h3>
+            <p class="calc-sub">Preencha suas medidas estimadas para calcular sua impulsão vertical atual e identificar
+              o nível mais indicado para começar.</p>
+
+            <div class="calc-inputs">
+              <div class="field">
+                <label for="reachStand">Alcance Parado (cm)</label>
+                <input type="number" id="reachStand" value="224" min="150" max="320">
+              </div>
+              <div class="field">
+                <label for="reachJump">Alcance no Salto (cm)</label>
+                <input type="number" id="reachJump" value="285" min="160" max="390">
+              </div>
+              <div class="field">
+                <label for="expLevel">Experiência</label>
+                <select id="expLevel">
+                  <option value="iniciante">Iniciante</option>
+                  <option value="intermediario" selected>Intermediário</option>
+                  <option value="avancado">Avançado / Competitivo</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-result">
+            <div class="calc-stats">
+              <div class="calc-stat">
+                <small>Impulsão Atual</small>
+                <strong id="vertResult">61 cm</strong>
+              </div>
+              <div class="calc-stat">
+                <small>Potencial Estimado</small>
+                <strong id="vertGoal">+8 a 14 cm</strong>
+              </div>
+            </div>
+            <p class="calc-rec" id="planRecommendation">
+              Recomendação: <strong>Plano Prata (2 Meses)</strong> — ideal para evoluir de potência base para pliometria
+              reativa e saltos com aproximação.
+            </p>
+            <button type="button" class="btn primary full-btn" id="calcActionBtn">Adquirir Plano Prata (R$
+              44,90)</button>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- PLANOS -->
     <section class="plans" id="planos">
       <div class="wrap">
-        <div class="section-head">
-          <div class="eyebrow">Escolha sua jornada</div>
-          <h2>Encontre seu próximo nível.</h2>
-          <p>Três opções de duração e proposta para diferentes momentos da sua preparação.</p>
+        <div class="section-head reveal">
+          <div class="eyebrow">PROGRAMAS DE TREINAMENTO</div>
+          <h2>Escolha o nível ideal para o seu momento.</h2>
+          <p>Todos os planos incluem planilhas organizadas por semana, identidade visual Kings of Vertical e links de
+            vídeos demonstrativos.</p>
         </div>
-        <div class="cards">
+
+        <div class="cards reveal">
+          <!-- BRONZE -->
           <article class="card">
             <div class="plan-label">PLANO BRONZE</div>
-            <h3>Adaptação</h3>
-            <div class="duration">Duração: 1 mês</div>
-            <div class="price">R$ 29,90</div>
-            <p class="desc">Para começar com uma proposta mais adaptativa e construir uma rotina de preparação.</p>
+            <h3>Fundação</h3>
+            <div class="duration">Duração: 1 mês (4 semanas)</div>
+            <div class="price">R$ 29<small>,90 / pagamento único</small></div>
+            <p class="desc">Treino adaptativo e menos intensificado para quem está começando e precisa preparar
+              articulações, tendões e mecânica de salto.</p>
             <ul>
-              <li>Proposta inicial de treinamento</li>
-              <li>Foco na adaptação aos exercícios</li>
-              <li>Construção de consistência</li>
+              <li>Foco em força de velocidade e fibras Tipo II</li>
+              <li>3 treinos semanais (A, B e C) com evolução gradual</li>
+              <li>Aquecimento articular e aterrissagem segura</li>
+              <li>Links de vídeos demonstrativos em todos os exercícios</li>
+              <li>Material ilustrativo pronto para treino</li>
             </ul>
-            <button type="button" class="btn secondary" onclick="abrirModal('Plano Bronze (1 mês - R$ 29,90)')">TENHO INTERESSE</button>
+            <button type="button" class="btn secondary select-plan" data-plan="Plano Bronze — Fundação"
+              data-duration="1 mês (4 semanas)" data-price="R$ 29,90">Adquirir Bronze</button>
           </article>
 
+          <!-- PRATA -->
           <article class="card featured">
-            <div class="tag">MAIS COMPLETO</div>
+            <div class="tag">MAIS ESCOLHIDO</div>
             <div class="plan-label">PLANO PRATA</div>
-            <h3>Progressão</h3>
-            <div class="duration">Duração: 2 meses</div>
-            <div class="price">R$ 44,90</div>
-            <p class="desc">Para quem busca uma rotina mais avançada, com constância e evolução progressiva.</p>
+            <h3>Explosão</h3>
+            <div class="duration">Duração: 2 meses (8 semanas)</div>
+            <div class="price">R$ 44<small>,90 / pagamento único</small></div>
+            <p class="desc">Progressão intensificada em dois blocos para aumentar força balística, contraste neural e
+              pliometria de choque.</p>
             <ul>
-              <li>Treinamento com progressão</li>
-              <li>Foco na constância</li>
-              <li>Desenvolvimento gradual da preparação</li>
+              <li>Bloco 1 (Força-Velocidade) + Bloco 2 (Choque Pliométrico)</li>
+              <li>Recrutamento avançado de fibras Tipo IIa e IIx</li>
+              <li>Treinos bilaterais, unilaterais e passada de ataque</li>
+              <li>Links de vídeos demonstrativos em todos os exercícios</li>
+              <li>Painel de evolução para medir ganhos em 30 e 60 dias</li>
             </ul>
-            <button type="button" class="btn primary" onclick="abrirModal('Plano Prata (2 meses - R$ 44,90)')">TENHO INTERESSE</button>
+            <button type="button" class="btn primary select-plan" data-plan="Plano Prata — Explosão"
+              data-duration="2 meses (8 semanas)" data-price="R$ 44,90">Adquirir Prata</button>
           </article>
 
+          <!-- OURO -->
           <article class="card">
             <div class="plan-label">PLANO OURO</div>
-            <h3>Alta performance</h3>
-            <div class="duration">Duração: 3 meses</div>
-            <div class="price">R$ 59,90</div>
-            <p class="desc">Uma jornada voltada ao fortalecimento e ao desenvolvimento da preparação física.</p>
+            <h3>Alto Rendimento</h3>
+            <div class="duration">Duração: 3 meses (12 semanas)</div>
+            <div class="price">R$ 59<small>,90 / pagamento único</small></div>
+            <p class="desc">Macrociclo completo para atletas competitivos, unindo resistência muscular e força explosiva
+              até os minutos decisivos.</p>
             <ul>
-              <li>Ênfase no fortalecimento</li>
-              <li>Preparação física avançada</li>
-              <li>Foco no desenvolvimento de performance</li>
+              <li>Foco integrado em fibras Tipo I (resistência) e Tipo II (explosão)</li>
+              <li>4 sessões semanais com blindagem tendínea e isometria</li>
+              <li>Contrastes avançados (PAP) e saltos sob fadiga controlada</li>
+              <li>Links de vídeos demonstrativos em todos os exercícios</li>
+              <li>Periodização de 3 mesociclos com polimento final</li>
             </ul>
-            <button type="button" class="btn secondary" onclick="abrirModal('Plano Ouro (3 meses - R$ 59,90)')">TENHO INTERESSE</button>
+            <button type="button" class="btn secondary select-plan" data-plan="Plano Ouro — Alto Rendimento"
+              data-duration="3 meses (12 semanas)" data-price="R$ 59,90">Adquirir Ouro</button>
           </article>
         </div>
 
-        <div class="pillar pix-box">
-          <div class="number">FORMAS DE PAGAMENTO</div>
-          <h3>Pagamento via Pix</h3>
-          <p>Você pode realizar o pagamento do seu plano via Pix. Entre em contato pelo WhatsApp para receber as instruções de pagamento e confirmar sua inscrição.</p>
-          <a class="btn primary pix-btn" href="https://api.whatsapp.com/send/?phone=%2B5541992247758&text=Ol%C3%A1%21%20Quero%20informa%C3%A7%C3%B5es%20sobre%20o%20pagamento%20via%20Pix.&type=phone_number&app_absent=0" target="_blank" rel="noopener">PAGAR VIA PIX / FALAR NO WHATSAPP</a>
-        </div>
-        <p class="note">Os planos apresentam propostas e durações diferentes. A evolução depende de fatores individuais, regularidade, recuperação e execução adequada. Não há promessa de resultados específicos.</p>
+        <p class="note">Ao clicar em adquirir, você será direcionado diretamente para o WhatsApp oficial de Bernardo
+          Reis para liberação do seu plano.</p>
       </div>
     </section>
 
-    <section id="sobre
+    <!-- SOBRE, GALERIA DE REFERÊNCIAS REAIS & BIOGRAFIA DE BERNARDO REIS -->
+    <section id="sobre">
+      <div class="wrap">
+        <div class="about reveal">
+          <div>
+            <div class="eyebrow">EXPERIÊNCIA REAL EM QUADRA</div>
+            <h2>Construído para quem quer dominar acima da rede e do aro.</h2>
+            <p>A <strong>Kings of Vertical</strong> nasceu dentro das quadras de competição para entregar uma
+              metodologia clara, progressiva e visualmente organizada para atletas que buscam superar limitações de
+              estatura através da potência vertical.</p>
+          </div>
+          <div class="quote">
+            "Eu não falo apenas sobre saltar. Eu vivo esse desafio dentro de quadra todos os dias."
+            <span>BERNARDO REIS — FUNDADOR DA KINGS OF VERTICAL</span>
+          </div>
+        </div>
+
+        <!-- GALERIA PUXANDO DA PASTA PUBLIC NA RAIZ -->
+        <div class="gallery reveal">
+          <figure>
+            <img id="imgGaleria1" src="public/WhatsApp Image 2026-12-15 at 11.36.54.jpeg"
+              alt="Bernardo Reis atacando acima do bloqueio no Campeonato Paranaense" loading="lazy">
+            <figcaption>
+              <strong>Alcance Vertical em Jogo</strong>
+              Ataque na rede superando o bloqueio adversário com máxima impulsão e tempo de bola.
+            </figcaption>
+          </figure>
+          <figure>
+            <img id="imgGaleria2" src="public/WhatsApp Image 2026-12-15 at 11.36.55 (2).jpeg"
+              alt="Salto ofensivo de Bernardo Reis na Taça Paraná" loading="lazy">
+            <figcaption>
+              <strong>Explosão &amp; Tempo de Voo</strong>
+              Passada de ataque convertendo velocidade horizontal em 3,42 m de alcance vertical.
+            </figcaption>
+          </figure>
+          <figure>
+            <img id="imgGaleria3" src="public/WhatsApp Image 2026-12-15 at 11.36.55.jpeg"
+              alt="Ataque na entrada de rede na Taça Paraná" loading="lazy">
+            <figcaption>
+              <strong>Potência &amp; Consistência</strong>
+              Sustentação da impulsão ao longo de torneios de alto nível competitivo.
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- BIOGRAFIA DE BERNARDO REIS -->
+        <div class="bio-showcase reveal" id="bernardo">
+          <div class="bio-text">
+            <div class="eyebrow">QUEM ESTÁ POR TRÁS DO MÉTODO</div>
+            <h2>Bernardo Reis</h2>
+            <div class="bio-lead">Eu não falo apenas sobre saltar. Eu vivo esse desafio.</div>
+            <p>Meu nome é <strong>Bernardo Reis</strong>, sou atleta de voleibol e estudante de Educação Física. Dentro
+              de um esporte em que a altura costuma chamar atenção, aprendi que dedicação, preparação e constância
+              também fazem diferença.</p>
+            <p>Mesmo com <strong>1,74 m de estatura</strong>, alcancei a marca de <strong>3,42 m de alcance no
+                salto</strong>. Essa experiência me motivou a estudar cada vez mais o desenvolvimento da impulsão e a
+              compartilhar essa jornada com outros atletas.</p>
+            <p class="no-bottom">A <strong>Kings of Vertical</strong> nasce dessa vivência: unir minha experiência
+              dentro das quadras aos conhecimentos que venho construindo na Educação Física, com uma proposta de
+              treinamento organizada, progressiva e comprometida com a evolução individual.</p>
+
+            <!-- DESTAQUE VISUAL DO ALCANCE VERTICAL -->
+            <div class="reach-highlight">
+              <div class="reach-box">
+                <small>Estatura</small>
+                <strong>1,74 m</strong>
+              </div>
+              <div class="reach-box featured-reach">
+                <small>Alcance no Salto</small>
+                <strong>3,42 m</strong>
+              </div>
+              <div class="reach-box">
+                <small>Diferença Real</small>
+                <strong>+1,68 m</strong>
+              </div>
+            </div>
+
+            <a class="btn primary"
+              href="https://wa.me/5541992247758?text=Ol%C3%A1%20Bernardo!%20Vi%20sua%20hist%C3%B3ria%20e%20seus%203,42m%20de%20alcance%20na%20Kings%20of%20Vertical%20e%20quero%20treinar%20minha%20impuls%C3%A3o."
+              target="_blank" rel="noopener">Treinar com Bernardo Reis</a>
+          </div>
+
+          <div class="creator-visual">
+            <div class="creator-main-card">
+              <img id="imgBioPrincipal" src="public/WhatsApp Image 2026-12-15 at 11.36.56.jpeg"
+                alt="Bernardo Reis — Atleta de Voleibol e Estudante de Educação Física" loading="lazy">
+              <div class="creator-badge">
+                <strong>Bernardo Reis</strong>
+                <span>Atleta de Voleibol • Estudante de Educação Física</span>
+              </div>
+            </div>
+            <div class="creator-sub-grid">
+              <div class="creator-sub-card">
+                <img id="imgBioSub1" src="public/WhatsApp Image 2026-12-15 at 11.36.55 (3).jpeg"
+                  alt="Premiação Federação Paranaense de Voleibol" loading="lazy">
+                <span>Competições Oficiais FPV</span>
+              </div>
+              <div class="creator-sub-card">
+                <img id="imgBioSub2" src="public/WhatsApp Image 2026-12-15 at 11.36.55 (1).jpeg"
+                  alt="Bloqueio duplo na rede" loading="lazy">
+                <span>Bloqueio &amp; Reatividade</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ INTERATIVO -->
+    <section id="duvidas" class="faq-section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">PERGUNTAS FREQUENTES</div>
+          <h2>Tire suas dúvidas antes de começar.</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-q" type="button">Qual plano devo escolher se nunca treinei pliometria? <i>+</i></button>
+            <div class="faq-a">O <strong>Plano Bronze (1 mês — R$ 29,90)</strong> é o ponto de partida ideal. Ele reduz
+              o impacto inicial, ensina a mecânica correta de aterrissagem e prepara tendões e articulações antes dos
+              treinos de choque.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">Posso conciliar os treinos com meus treinos de vôlei ou basquete?
+              <i>+</i></button>
+            <div class="faq-a">Sim. Os treinos são organizados em 3 a 4 sessões semanais com volume controlado e semanas
+              de descarga (Deload) para não gerar fadiga excessiva durante os treinos técnicos em quadra.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">Como recebo o material após escolher meu plano? <i>+</i></button>
+            <div class="faq-a">Basta clicar no botão do plano desejado para abrir o WhatsApp direto de Bernardo Reis
+              <strong>(41) 99224-7758</strong> com seu pedido pronto e receber o acesso completo à planilha ilustrada
+              com todos os vídeos demonstrativos.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contact" id="contato">
+      <div class="wrap reveal">
+        <div class="eyebrow">PRONTO PARA DECOLAR?</div>
+        <h2>Fale diretamente com Bernardo Reis no WhatsApp.</h2>
+        <p>Tire suas dúvidas sobre os planos Bronze, Prata ou Ouro e comece hoje mesmo sua evolução na impulsão
+          vertical.</p>
+        <div class="actions center-actions">
+          <a class="btn primary"
+            href="https://wa.me/5541992247758?text=Ol%C3%A1%20Bernardo!%20Vim%20pelo%20site%20Kings%20of%20Vertical%20e%20quero%20come%C3%A7ar%20meu%20treino%20de%20impuls%C3%A3o."
+            target="_blank" rel="noopener">Chamar no WhatsApp (41) 99224-7758</a>
+          <a class="btn secondary" href="#planos">Ver Planos Disponíveis</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <svg width="145" height="56" viewBox="0 0 380 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M148 34L142 13L167 23L190 5L213 23L238 13L232 34H148Z" stroke="#78f52b" stroke-width="6"
+            stroke-linejoin="round" />
+          <path d="M122 39H142L134 65L163 39H186L152 67L176 92H154L134 71L128 92H108L122 39Z" fill="#FFFFFF" />
+          <path d="M178 39H198L204 74L235 39H256L208 92H187L178 39Z" fill="#FFFFFF" />
+          <path d="M261 39H273L222 92H210L261 39Z" fill="#78f52b" />
+          <text x="190" y="109" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif"
+            font-weight="800" font-style="italic" font-size="14" letter-spacing="7">KINGS OF</text>
+          <text x="190" y="133" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif"
+            font-weight="900" font-style="italic" font-size="28" letter-spacing="2">VERTICAL</text>
+        </svg>
+      </div>
+      <div>Bernardo Reis • WhatsApp: (41) 99224-7758 &nbsp;•&nbsp; © <span id="year"></span> Kings of Vertical.</div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE DIRETO WHATSAPP -->
+  <a class="wa-float"
+    href="https://wa.me/5541992247758?text=Ol%C3%A1%20Bernardo!%20Gostaria%20de%20informações%20sobre%20os%20treinos%20da%20Kings%20of%20Vertical."
+    target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <span>💬 WhatsApp (41) 99224-7758</span>
+  </a>
+
+  <!-- MODAL INTERATIVO DE SELEÇÃO DE PLANO -> REDIRECIONA PARA O WHATSAPP -->
+  <div class="modal-backdrop" id="planModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button class="modal-close" id="modalClose" aria-label="Fechar janela">×</button>
+      <div class="eyebrow">FINALIZAR NO WHATSAPP</div>
+      <h3 id="modalTitle">Plano Prata — Explosão</h3>
+      <div class="modal-summary">
+        <div>
+          <strong id="modalDuration">Duração: 2 meses (8 semanas)</strong>
+          <span>Planilha ilustrada + links de vídeos</span>
+        </div>
+        <div id="modalPrice" class="modal-price">R$ 44,90</div>
+      </div>
+
+      <form class="modal-form" id="checkoutForm">
+        <div class="field">
+          <label for="athleteName">Seu Nome</label>
+          <input type="text" id="athleteName" placeholder="Ex: Lucas Silva" required>
+        </div>
+        <div class="field">
+          <label for="athleteSport">Modalidade Principal</label>
+          <select id="athleteSport">
+            <option value="Vôlei">Vôlei</option>
+            <option value="Basquete">Basquete</option>
+            <option value="Vôlei e Basquete">Vôlei e Basquete</option>
+          </select>
+        </div>
+        <button type="submit" class="btn primary modal-submit">Ir para o WhatsApp de Bernardo Reis</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
